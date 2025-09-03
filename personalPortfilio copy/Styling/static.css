@@ -1,0 +1,66 @@
+/* 
+  CITATIONS & PROVENANCE
+  - AUTHOR: GitHub Copilot (AI assistant) — 2025-08-28
+  - Static-width layout patterns: MDN (https://developer.mozilla.org/en-US/docs/Web/CSS)
+  - Color palette and typography choices: Google Fonts + color theory references
+  - Notes: static design stylesheet (pixel-based widths).
+*/
+
+/* Static Layout Design */
+/* Color Palette: #ffffff, #333333, #007acc, #e0e0e0, #004578 */
+/* Typeface: 'Roboto', sans-serif */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #e0e0e0;
+  color: #333333;
+}
+
+.container {
+  width: 960px;
+  margin: 0 auto;
+}
+
+header {
+  height: 80px;
+  background-color: #007acc;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-right: 20px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+main {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+footer {
+  height: 50px;
+  background-color: #004578;
+  color: #ffffff;
+  text-align: center;
+  line-height: 50px;
+  margin-top: 20px;
+}

@@ -1,0 +1,85 @@
+/* Responsive Layout Design */
+/* Color Palette: #fdf6e3, #586e75, #268bd2, #073642, #eee8d5 */
+/* Typefaces: 'Merriweather', serif; 'Open Sans', sans-serif */
+
+/* 
+  CITATIONS & PROVENANCE
+  - AUTHOR: GitHub Copilot (AI assistant) — 2025-08-28
+  - Responsive design & media queries: MDN (https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
+  - Background-image techniques (parallax/hero): MDN / CSS-Tricks patterns
+  - Notes: responsive stylesheet with percent widths and header image usage.
+*/
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fdf6e3;
+  color: #073642;
+}
+
+header {
+  height: 70px;
+  background-image: url("../images/header-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2%;
+}
+
+.theme-title {
+  font-family: 'Merriweather', serif;
+  font-size: 1.5rem;
+  color: #586e75;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 1rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #eee8d5;
+}
+
+.container {
+  width: 100%;
+  padding: 2%;
+}
+
+main {
+  padding: 2%;
+  background-color: rgba(255,255,255,0.8);
+  border-radius: 8px;
+  margin: 20px auto;
+}
+
+footer {
+  height: 60px;
+  background-color: #586e75;
+  color: #fdf6e3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2%;
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul li {
+    margin: 0.5rem 0;
+  }
+}
